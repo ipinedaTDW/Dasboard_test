@@ -13,6 +13,8 @@ annotation PBI_ProTooling = ["DevMode"]
 
 annotation PBI_QueryOrder = ["DIM_CLIENTE","DIM_EMPLEADO","DIM_FECHA","DIM_PRODUCTO","DIM_SUCURSAL","FCT_VENTAS","pServidor","pAlmacen","pRol"]
 
+annotation __TEdtr = 1
+
 ref table DIM_CLIENTE
 ref table DIM_EMPLEADO
 ref table DIM_FECHA

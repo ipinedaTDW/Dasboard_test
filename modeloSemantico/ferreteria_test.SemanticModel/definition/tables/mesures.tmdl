@@ -1,7 +1,14 @@
 table mesures
 	lineageTag: 13deb856-a7a3-4e7c-bd72-839d52b0e440
 
+	measure ventas_brutas = SUM('FCT_VENTAS'[Monto Bruto])
+		lineageTag: b90db482-072a-4ddb-ba60-bdde74bdde07
+
+	measure descuentos = SUM( 'FCT_VENTAS'[Monto Descuento])
+		lineageTag: 42c37f87-23f3-4f08-b66e-eb54a3a35355
+
 	column Column
+		isHidden
 		formatString: 0
 		lineageTag: f9ebce27-32c6-49d3-a213-319063d7aa99
 		summarizeBy: sum
