@@ -1,45 +1,36 @@
-relationship 0a6d2fa4-7fc0-4d98-8307-b25b286a949e
+relationship 89db5c55-9686-4741-a99f-abea80462f15
 	joinOnDateBehavior: datePartOnly
-	fromColumn: DIM_CLIENTE.FECHA_REGISTRO
-	toColumn: LocalDateTable_81182a79-c35e-4b5d-96d3-ecd858b40a74.Date
+	fromColumn: DIM_CLIENTE.'Fecha Registro'
+	toColumn: LocalDateTable_9d3fe2cd-dde7-4ed7-a4fb-e0143f3db275.Date
 
-relationship 2ac9d6f6-bb6e-4ae0-b4f5-fcfbb9b91371
+relationship ac856a79-0e60-4836-a6d7-ea7ce0ddc9f0
 	joinOnDateBehavior: datePartOnly
-	fromColumn: DIM_EMPLEADO.FECHA_CONTRATACION
-	toColumn: LocalDateTable_86c8e445-1a62-4649-900a-f0a79e83d1bc.Date
+	fromColumn: DIM_EMPLEADO.'Fecha Contratacion'
+	toColumn: LocalDateTable_c61bfcd1-241e-439d-89b4-e50ec8ae67ab.Date
 
-relationship d824729f-6911-4d1d-a082-aae33b5018ae
+relationship 48c6d444-9436-45a4-9a89-a158730a5a0d
 	joinOnDateBehavior: datePartOnly
-	fromColumn: DIM_FECHA.FECHA
-	toColumn: LocalDateTable_172dd6ea-f972-4c77-bb6f-1160feae94d9.Date
+	fromColumn: DIM_SUCURSAL.'Fecha Apertura'
+	toColumn: LocalDateTable_6a5501a3-c529-4168-a6c7-f6b49b7a3903.Date
 
-relationship 0f091f40-6b85-4e6d-9353-0f0df9693c97
-	joinOnDateBehavior: datePartOnly
-	fromColumn: DIM_SUCURSAL.FECHA_APERTURA
-	toColumn: LocalDateTable_6eca6964-18d1-4a0e-b568-0903d2b04841.Date
+relationship AutoDetected_bf91b1e3-3c1d-450b-9063-7f7ebe557a41
+	fromColumn: FCT_VENTAS.'Cliente Key'
+	toColumn: DIM_CLIENTE.'Cliente Key'
 
-relationship AutoDetected_b6c8829e-770d-4ada-9268-d1fc676c55df
-	fromColumn: FCT_VENTAS.CLIENTE_KEY
-	toColumn: DIM_CLIENTE.CLIENTE_KEY
+relationship AutoDetected_d3e8111f-34c4-4301-967d-9809e9b4379a
+	fromColumn: FCT_VENTAS.'Empleado Key'
+	toColumn: DIM_EMPLEADO.'Empleado Key'
 
-relationship AutoDetected_5e61c118-c212-4258-bb95-ae81aa1e1251
-	fromColumn: DIM_CLIENTE.CIUDAD
-	toColumn: DIM_SUCURSAL.CIUDAD
+relationship AutoDetected_4d71f67f-906e-48e6-a8d2-af5e1d95eb5c
+	fromColumn: FCT_VENTAS.'Fecha Key'
+	toColumn: DIM_FECHA.'Fecha Key'
 
-relationship AutoDetected_0a29db55-0b4b-4956-a93f-53fb7ab18d45
-	fromColumn: FCT_VENTAS.EMPLEADO_KEY
-	toColumn: DIM_EMPLEADO.EMPLEADO_KEY
+relationship AutoDetected_f3da453c-bc2b-4718-98d6-e3c3412f6386
+	fromColumn: FCT_VENTAS.'Producto Key'
+	toColumn: DIM_PRODUCTO.'Producto Key'
 
-relationship AutoDetected_f4b7fbfc-3a16-48c9-806e-b30992860874
-	fromColumn: FCT_VENTAS.FECHA_KEY
-	toColumn: DIM_FECHA.FECHA_KEY
-
-relationship AutoDetected_c62355dc-3ab7-4bba-9c35-0a5811aad9ac
-	fromColumn: FCT_VENTAS.PRODUCTO_KEY
-	toColumn: DIM_PRODUCTO.PRODUCTO_KEY
-
-relationship AutoDetected_262e9b1f-13d5-4233-9fa7-0f2e70d64849
+relationship AutoDetected_06c21518-86a2-4054-beee-7311b945fcce
 	isActive: false
-	fromColumn: FCT_VENTAS.SUCURSAL_KEY
-	toColumn: DIM_SUCURSAL.SUCURSAL_KEY
+	fromColumn: FCT_VENTAS.'Sucursal Key'
+	toColumn: DIM_SUCURSAL.'Sucursal Key'
 

@@ -1,107 +1,107 @@
 table DIM_PRODUCTO
 	lineageTag: 16e43b91-2d7d-4ed3-ae3f-541e9c788b65
 
-	column PRODUCTO_KEY
+	column 'Producto Key'
 		dataType: string
-		lineageTag: 552de7e0-6414-4c7b-bd6d-3f82822224b7
+		lineageTag: 2e857e35-9575-42f1-8430-285a23a1b51e
 		summarizeBy: none
-		sourceColumn: PRODUCTO_KEY
+		sourceColumn: Producto Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column ID_PRODUCTO
+	column 'Id Producto'
 		dataType: double
-		lineageTag: 8951b1fe-c5c6-4f0a-b5fb-2697ba67c8e2
+		lineageTag: 10ab1ae8-3997-49af-941e-218382d2346a
 		summarizeBy: none
-		sourceColumn: ID_PRODUCTO
+		sourceColumn: Id Producto
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column SKU
+	column Sku
 		dataType: string
-		lineageTag: 0fe3ef0a-93ba-451d-a6b6-fe767e86be0e
+		lineageTag: 1aeefb38-da56-4b4b-b0ae-7bd7cbae19da
 		summarizeBy: none
-		sourceColumn: SKU
+		sourceColumn: Sku
 
 		annotation SummarizationSetBy = Automatic
 
-	column PRODUCTO
+	column Producto
 		dataType: string
-		lineageTag: fbe09302-6809-4c27-bcf3-8dcf3753b45a
+		lineageTag: 681a2698-76ef-4e62-b9a3-9fec2c6adb7d
 		summarizeBy: none
-		sourceColumn: PRODUCTO
+		sourceColumn: Producto
 
 		annotation SummarizationSetBy = Automatic
 
-	column UNIDAD_MEDIDA
+	column 'Unidad Medida'
 		dataType: string
-		lineageTag: 512d7c65-1edf-4877-8f0e-57204e8ca98b
+		lineageTag: 0fb3bdfc-bb75-44f4-95aa-6fe624c54319
 		summarizeBy: none
-		sourceColumn: UNIDAD_MEDIDA
+		sourceColumn: Unidad Medida
 
 		annotation SummarizationSetBy = Automatic
 
-	column CATEGORIA_NIVEL_1
+	column 'Categoria Nivel 1'
 		dataType: string
-		lineageTag: 1f8f03c0-d203-4377-bbc6-91aab0cf22d8
+		lineageTag: 8d38d9c3-ca0e-4656-8eca-ecf08720efdc
 		summarizeBy: none
-		sourceColumn: CATEGORIA_NIVEL_1
+		sourceColumn: Categoria Nivel 1
 
 		annotation SummarizationSetBy = Automatic
 
-	column CATEGORIA_NIVEL_2
+	column 'Categoria Nivel 2'
 		dataType: string
-		lineageTag: bd4649d9-8b9e-4261-9834-02adcf2feeef
+		lineageTag: 6f7880e5-d6c7-4fa2-a2f0-3bbfe1a4a36a
 		summarizeBy: none
-		sourceColumn: CATEGORIA_NIVEL_2
+		sourceColumn: Categoria Nivel 2
 
 		annotation SummarizationSetBy = Automatic
 
-	column MARCA
+	column Marca
 		dataType: string
-		lineageTag: c2ae1398-a47d-4c45-8a89-5b97b350ab4f
+		lineageTag: d60c8fbd-04ad-4e9c-8e0e-a89e3c729766
 		summarizeBy: none
-		sourceColumn: MARCA
+		sourceColumn: Marca
 
 		annotation SummarizationSetBy = Automatic
 
-	column COSTO_UNITARIO
+	column 'Costo Unitario'
 		dataType: double
-		lineageTag: 3d7a8cf5-b845-4e31-a0a5-0c469edc6eb6
+		lineageTag: b263d7a6-baac-405e-b77f-4ef702b9ea1e
 		summarizeBy: none
-		sourceColumn: COSTO_UNITARIO
+		sourceColumn: Costo Unitario
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column PRECIO_LISTA
+	column 'Precio Lista'
 		dataType: double
-		lineageTag: d0540dc5-e4d5-4d77-b1f7-5f8cd2c41166
+		lineageTag: 3ecb891d-5224-4af5-a2ba-8e732ce69dfa
 		summarizeBy: none
-		sourceColumn: PRECIO_LISTA
+		sourceColumn: Precio Lista
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column ES_PRECIO_BAJO_COSTO
+	column 'Es Precio Bajo Costo'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 7eee8784-3c59-4cf0-9f53-1b0d13e5fd8e
+		lineageTag: 47e437d2-1598-476e-b800-cadd2b921452
 		summarizeBy: none
-		sourceColumn: ES_PRECIO_BAJO_COSTO
+		sourceColumn: Es Precio Bajo Costo
 
 		annotation SummarizationSetBy = Automatic
 
-	column ES_ACTIVO
+	column 'Es Activo'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 40306981-871b-4c99-abae-909638cef7b7
+		lineageTag: 8a5ef7f7-b77f-4db5-88f6-d4a186bfd1b3
 		summarizeBy: none
-		sourceColumn: ES_ACTIVO
+		sourceColumn: Es Activo
 
 		annotation SummarizationSetBy = Automatic
 
@@ -109,10 +109,15 @@ table DIM_PRODUCTO
 		mode: import
 		source =
 				let
-				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
-				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
-				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
-				    DIM_PRODUCTO_Table = GOLD_SV_Schema{[Name="DIM_PRODUCTO",Kind="Table"]}[Data]
+				    Origen   = Snowflake.Databases ( pServidor, pAlmacen, [ Implementation = "2.0", Role = pRol ] ),
+				    Base     = Origen{ [ Name = "ANALYTICS", Kind = "Database" ] }[Data],
+				    Esquema  = Base{ [ Name = "GOLD_SV", Kind = "Schema" ] }[Data],
+				    Tabla    = Esquema{ [ Name = "DIM_PRODUCTO", Kind = "Table" ] }[Data],
+				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) )
 				in
-				    DIM_PRODUCTO_Table
+				    Nombres
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 

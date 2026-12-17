@@ -1,0 +1,21 @@
+expression pServidor = "CTVNZWP-DV92970.snowflakecomputing.com" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 29f93858-c783-4a08-98ba-0b4043f6b050
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression pAlmacen = "TRANSFORMING" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: b1b4bd73-9289-4935-9e1d-f75ccb89c3e0
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression pRol = "BI_READER" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 9d6fa5fa-6d40-43b8-8743-ccaec3c8b0f3
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

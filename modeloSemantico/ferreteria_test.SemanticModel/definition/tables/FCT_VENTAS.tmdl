@@ -1,197 +1,197 @@
 table FCT_VENTAS
 	lineageTag: 65d79905-21cd-47de-a26c-eb21546aa5c4
 
-	column DETALLE_KEY
+	column 'Detalle Key'
 		dataType: string
-		lineageTag: 17fde7c2-3f90-43f6-9802-e13f99fb7725
+		lineageTag: e373830e-6c4f-4d1d-b556-fc6152c61790
 		summarizeBy: none
-		sourceColumn: DETALLE_KEY
+		sourceColumn: Detalle Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column ID_DETALLE
+	column 'Id Detalle'
 		dataType: double
-		lineageTag: 1135fc09-e05f-4f80-9f7a-f8f7efff0345
+		lineageTag: fb9b2c55-02e7-4472-b781-5cdd4d9e4d5c
 		summarizeBy: sum
-		sourceColumn: ID_DETALLE
+		sourceColumn: Id Detalle
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column ID_VENTA
+	column 'Id Venta'
 		dataType: double
-		lineageTag: 60f5ac03-6f83-439c-b848-e537dea24ba7
+		lineageTag: 9200a2ef-e669-41d6-89da-cef6ab102953
 		summarizeBy: sum
-		sourceColumn: ID_VENTA
+		sourceColumn: Id Venta
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column NUMERO_LINEA
+	column 'Numero Linea'
 		dataType: double
-		lineageTag: 7dc497d0-fed4-4615-a264-c0e11464caf5
+		lineageTag: 4bd865da-4fa6-4903-bbf3-0cf83dab0793
 		summarizeBy: sum
-		sourceColumn: NUMERO_LINEA
+		sourceColumn: Numero Linea
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column NUMERO_FACTURA
+	column 'Numero Factura'
 		dataType: string
-		lineageTag: aab420d2-76cf-47e9-b97d-901763adc520
+		lineageTag: 4685b948-12f6-4388-95a3-a2f34b2e83a9
 		summarizeBy: none
-		sourceColumn: NUMERO_FACTURA
+		sourceColumn: Numero Factura
 
 		annotation SummarizationSetBy = Automatic
 
-	column FECHA_KEY
+	column 'Fecha Key'
 		dataType: double
-		lineageTag: fc76ac98-0b6f-4d24-982d-a366bc6f3a2e
+		lineageTag: ccf7992f-703e-46ea-b64b-1ef405a0d3f0
 		summarizeBy: none
-		sourceColumn: FECHA_KEY
+		sourceColumn: Fecha Key
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column CLIENTE_KEY
+	column 'Cliente Key'
 		dataType: string
-		lineageTag: 59be580f-df3f-462c-844e-274bb63e4739
+		lineageTag: 12e6450d-fc84-4c8a-bd29-bcdf368117ae
 		summarizeBy: none
-		sourceColumn: CLIENTE_KEY
+		sourceColumn: Cliente Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column PRODUCTO_KEY
+	column 'Producto Key'
 		dataType: string
-		lineageTag: 2d508808-96a2-4d7e-9577-c6c6ee2f3bd3
+		lineageTag: 6276671a-3c33-4266-8b98-ca3773bf52d1
 		summarizeBy: none
-		sourceColumn: PRODUCTO_KEY
+		sourceColumn: Producto Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column SUCURSAL_KEY
+	column 'Sucursal Key'
 		dataType: string
-		lineageTag: b9908991-1573-41b9-9b65-2403626f4131
+		lineageTag: 8039cf34-8f71-42f8-a209-d6e936ffb2bc
 		summarizeBy: none
-		sourceColumn: SUCURSAL_KEY
+		sourceColumn: Sucursal Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column EMPLEADO_KEY
+	column 'Empleado Key'
 		dataType: string
-		lineageTag: f39649f4-523d-4e29-9e9f-e2c748ce165d
+		lineageTag: 19834a81-80a7-4470-bac8-b112eff06afa
 		summarizeBy: none
-		sourceColumn: EMPLEADO_KEY
+		sourceColumn: Empleado Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column ID_PROMOCION
+	column 'Id Promocion'
 		dataType: double
-		lineageTag: e86caa54-2d1d-4e76-a547-aba9233de69e
+		lineageTag: f6ca2a7a-323a-4e3c-ac56-586375835219
 		summarizeBy: sum
-		sourceColumn: ID_PROMOCION
+		sourceColumn: Id Promocion
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column MONEDA
+	column Moneda
 		dataType: string
-		lineageTag: 147f07ae-dc76-48a0-baa8-a1172f608e9d
+		lineageTag: 48b143b4-14bd-4379-a5cb-873fdd1f7e89
 		summarizeBy: none
-		sourceColumn: MONEDA
+		sourceColumn: Moneda
 
 		annotation SummarizationSetBy = Automatic
 
-	column CANTIDAD
+	column Cantidad
 		dataType: double
-		lineageTag: 157622b9-5793-4f16-ad76-9e060683b544
+		lineageTag: a2ce5d5f-fdaa-441f-8a79-4598384c4167
 		summarizeBy: sum
-		sourceColumn: CANTIDAD
-
-		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	column PRECIO_UNITARIO
-		dataType: double
-		lineageTag: 282c584d-5618-46f1-a2c2-be04df605371
-		summarizeBy: sum
-		sourceColumn: PRECIO_UNITARIO
+		sourceColumn: Cantidad
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column PORCENTAJE_DESCUENTO
+	column 'Precio Unitario'
 		dataType: double
-		lineageTag: c48b20a8-c7e2-462d-aaca-fce63c3353ba
+		lineageTag: 5d226c3c-07d5-4a8f-a912-1d780b91f677
 		summarizeBy: sum
-		sourceColumn: PORCENTAJE_DESCUENTO
+		sourceColumn: Precio Unitario
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column MONTO_BRUTO
+	column 'Porcentaje Descuento'
 		dataType: double
-		lineageTag: e915f704-d3d0-40b5-acdd-c48f7d2882fa
+		lineageTag: 4f0940e5-305c-4910-9edc-93f78ebf2f61
 		summarizeBy: sum
-		sourceColumn: MONTO_BRUTO
+		sourceColumn: Porcentaje Descuento
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column MONTO_DESCUENTO
+	column 'Monto Bruto'
 		dataType: double
-		lineageTag: 2675c64d-8a13-4843-8251-89313b9328f9
+		lineageTag: 9784124f-b4cf-40a3-bf70-e3d37cc886dc
 		summarizeBy: sum
-		sourceColumn: MONTO_DESCUENTO
+		sourceColumn: Monto Bruto
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column MONTO_IMPUESTO
+	column 'Monto Descuento'
 		dataType: double
-		lineageTag: 17827ce5-93a8-4cc0-9818-317790865c7b
+		lineageTag: f2402cb2-1657-4e95-ac7d-a0f66da69702
 		summarizeBy: sum
-		sourceColumn: MONTO_IMPUESTO
+		sourceColumn: Monto Descuento
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column TOTAL_LINEA
+	column 'Monto Impuesto'
 		dataType: double
-		lineageTag: a050fe22-c34a-4754-b50c-c10e1e656438
+		lineageTag: 30674de9-42e2-4b70-8d41-eada1fb3f78a
 		summarizeBy: sum
-		sourceColumn: TOTAL_LINEA
+		sourceColumn: Monto Impuesto
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column COSTO_TOTAL
+	column 'Total Linea'
 		dataType: double
-		lineageTag: 6f119107-3190-418b-8d74-afea3c4b1946
+		lineageTag: 8d87e8a2-efea-4a7b-8e8e-46c1a533ee95
 		summarizeBy: sum
-		sourceColumn: COSTO_TOTAL
+		sourceColumn: Total Linea
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column MARGEN
+	column 'Costo Linea'
 		dataType: double
-		lineageTag: 0c5f24e8-53c9-4be1-a26b-777ecff84fe1
+		lineageTag: 37e7f463-607c-4162-99bc-408a0b8db275
 		summarizeBy: sum
-		sourceColumn: MARGEN
+		sourceColumn: Costo Linea
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Margen Linea'
+		dataType: double
+		lineageTag: ef1ca13e-5f59-450d-9edf-7c935cddeca3
+		summarizeBy: sum
+		sourceColumn: Margen Linea
 
 		annotation SummarizationSetBy = Automatic
 
@@ -201,10 +201,16 @@ table FCT_VENTAS
 		mode: import
 		source =
 				let
-				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
-				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
-				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
-				    FCT_VENTAS_Table = GOLD_SV_Schema{[Name="FCT_VENTAS",Kind="Table"]}[Data]
+				    Origen   = Snowflake.Databases ( pServidor, pAlmacen, [ Implementation = "2.0", Role = pRol ] ),
+				    Base     = Origen{ [ Name = "ANALYTICS", Kind = "Database" ] }[Data],
+				    Esquema  = Base{ [ Name = "GOLD_SV", Kind = "Schema" ] }[Data],
+				    Tabla    = Esquema{ [ Name = "FCT_VENTAS", Kind = "Table" ] }[Data],
+				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) ),
+				    Final    = Table.RenameColumns ( Nombres, { { "Costo Total", "Costo Linea" }, { "Margen", "Margen Linea" } } )
 				in
-				    FCT_VENTAS_Table
+				    Final
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 

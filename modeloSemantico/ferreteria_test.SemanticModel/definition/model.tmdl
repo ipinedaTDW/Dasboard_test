@@ -11,19 +11,18 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["DIM_CLIENTE","DIM_EMPLEADO","DIM_FECHA","DIM_PRODUCTO","DIM_SUCURSAL","FCT_VENTAS"]
+annotation PBI_QueryOrder = ["DIM_CLIENTE","DIM_EMPLEADO","DIM_FECHA","DIM_PRODUCTO","DIM_SUCURSAL","FCT_VENTAS","pServidor","pAlmacen","pRol"]
 
 ref table DIM_CLIENTE
-ref table DateTableTemplate_dc7f3c99-d5bc-4357-8f34-f1c491038440
-ref table LocalDateTable_81182a79-c35e-4b5d-96d3-ecd858b40a74
 ref table DIM_EMPLEADO
-ref table LocalDateTable_86c8e445-1a62-4649-900a-f0a79e83d1bc
 ref table DIM_FECHA
-ref table LocalDateTable_172dd6ea-f972-4c77-bb6f-1160feae94d9
 ref table DIM_PRODUCTO
 ref table DIM_SUCURSAL
-ref table LocalDateTable_6eca6964-18d1-4a0e-b568-0903d2b04841
 ref table FCT_VENTAS
+ref table DateTableTemplate_6ddad0af-9c98-46fc-9968-8b315b455bba
+ref table LocalDateTable_9d3fe2cd-dde7-4ed7-a4fb-e0143f3db275
+ref table LocalDateTable_c61bfcd1-241e-439d-89b4-e50ec8ae67ab
+ref table LocalDateTable_6a5501a3-c529-4168-a6c7-f6b49b7a3903
 
 ref cultureInfo en-US
 

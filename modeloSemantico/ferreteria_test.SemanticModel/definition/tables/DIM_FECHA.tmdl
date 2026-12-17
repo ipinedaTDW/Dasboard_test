@@ -1,104 +1,107 @@
 table DIM_FECHA
 	lineageTag: 1b4d32fa-4fe3-4d73-ad15-c1e23198011b
+	dataCategory: Time
 
-	column FECHA_KEY
+	column 'Fecha Key'
 		dataType: double
-		lineageTag: 40664034-e256-458f-b5a1-33758a76ab0a
+		lineageTag: 1ce45b1a-391c-4bc3-b3b1-12efa7377514
 		summarizeBy: none
-		sourceColumn: FECHA_KEY
+		sourceColumn: Fecha Key
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column FECHA
+	column Fecha
 		dataType: dateTime
+		isKey
 		formatString: Long Date
-		lineageTag: 26556a33-71b8-4fed-80ad-a2621cba35ce
+		lineageTag: 5c942af3-2da9-43b4-a036-6edf740a69b4
 		summarizeBy: none
-		sourceColumn: FECHA
-
-		variation Variation
-			isDefault
-			relationship: d824729f-6911-4d1d-a082-aae33b5018ae
-			defaultHierarchy: LocalDateTable_172dd6ea-f972-4c77-bb6f-1160feae94d9.'Date Hierarchy'
+		sourceColumn: Fecha
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
 
-	column ANIO
+	column Anio
 		dataType: double
-		lineageTag: 7c15e64f-c11f-4465-9667-acc1ee67ba12
+		lineageTag: 0c8fd336-7a20-4886-ac06-e9652cdfa4a5
 		summarizeBy: sum
-		sourceColumn: ANIO
+		sourceColumn: Anio
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column TRIMESTRE
+	column Trimestre
 		dataType: double
-		lineageTag: 52863730-abc3-4bb5-8c65-13df9f6380dc
+		lineageTag: d0df185d-bfd1-4c1d-92c3-11dd077cfd99
 		summarizeBy: sum
-		sourceColumn: TRIMESTRE
+		sourceColumn: Trimestre
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column MES
+	column Mes
 		dataType: double
-		lineageTag: 33747e06-45b7-4699-9003-03215c39d0b6
+		lineageTag: ace33a63-ab6a-4fb7-bed3-08015e1d3681
 		summarizeBy: sum
-		sourceColumn: MES
+		sourceColumn: Mes
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column NOMBRE_MES
+	column 'Nombre Mes'
 		dataType: string
-		lineageTag: d9cbafbf-5c14-4025-8030-453eac149714
+		lineageTag: 014b7b1d-a146-462f-b9b6-7dd835361431
 		summarizeBy: none
-		sourceColumn: NOMBRE_MES
+		sourceColumn: Nombre Mes
+		sortByColumn: Mes
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
-	column DIA
+	column Dia
 		dataType: double
-		lineageTag: f98210c0-3ac4-4212-8430-8c3c94c14117
+		lineageTag: 523b119b-9989-4d5b-a875-96a74328208a
 		summarizeBy: sum
-		sourceColumn: DIA
+		sourceColumn: Dia
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column DIA_SEMANA
+	column 'Dia Semana'
 		dataType: double
-		lineageTag: e1b80e8a-1015-457e-95cc-1c1c398c9585
+		lineageTag: bd57154e-d13b-42fa-af0a-d4ec565c90e2
 		summarizeBy: sum
-		sourceColumn: DIA_SEMANA
+		sourceColumn: Dia Semana
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column NOMBRE_DIA
+	column 'Nombre Dia'
 		dataType: string
-		lineageTag: 2eb6885c-ec3c-4373-b74f-7cbfede52b33
+		lineageTag: 80ab4255-5d2d-4c44-8f2e-da8d94fa2d66
 		summarizeBy: none
-		sourceColumn: NOMBRE_DIA
+		sourceColumn: Nombre Dia
+		sortByColumn: 'Dia Semana'
+
+		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
-	column ES_FIN_DE_SEMANA
+	column 'Es Fin De Semana'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: ae5dd725-a4ab-4c95-adf7-a5a3d6311da5
+		lineageTag: 15352c10-a714-49b7-9375-1038fbf590da
 		summarizeBy: none
-		sourceColumn: ES_FIN_DE_SEMANA
+		sourceColumn: Es Fin De Semana
 
 		annotation SummarizationSetBy = Automatic
 
@@ -106,10 +109,15 @@ table DIM_FECHA
 		mode: import
 		source =
 				let
-				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
-				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
-				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
-				    DIM_FECHA_Table = GOLD_SV_Schema{[Name="DIM_FECHA",Kind="Table"]}[Data]
+				    Origen   = Snowflake.Databases ( pServidor, pAlmacen, [ Implementation = "2.0", Role = pRol ] ),
+				    Base     = Origen{ [ Name = "ANALYTICS", Kind = "Database" ] }[Data],
+				    Esquema  = Base{ [ Name = "GOLD_SV", Kind = "Schema" ] }[Data],
+				    Tabla    = Esquema{ [ Name = "DIM_FECHA", Kind = "Table" ] }[Data],
+				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) )
 				in
-				    DIM_FECHA_Table
+				    Nombres
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 

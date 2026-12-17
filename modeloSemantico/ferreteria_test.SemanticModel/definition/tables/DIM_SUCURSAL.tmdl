@@ -1,102 +1,102 @@
 table DIM_SUCURSAL
 	lineageTag: e871888c-0ddb-459d-b0a5-4f2c7bb9e88b
 
-	column SUCURSAL_KEY
+	column 'Sucursal Key'
 		dataType: string
-		lineageTag: cc532dc5-7340-40ee-bb8c-15c5e5415f81
+		lineageTag: 8b90aa9d-a976-43b5-9617-bcf5a1227de1
 		summarizeBy: none
-		sourceColumn: SUCURSAL_KEY
+		sourceColumn: Sucursal Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column ID_SUCURSAL
+	column 'Id Sucursal'
 		dataType: double
-		lineageTag: 771ec379-5c51-42d0-a03a-9d948b5777de
+		lineageTag: 1f15c1ff-93e7-43d1-8a2e-9dc8d4cf8ded
 		summarizeBy: sum
-		sourceColumn: ID_SUCURSAL
+		sourceColumn: Id Sucursal
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column CODIGO_SUCURSAL
+	column 'Codigo Sucursal'
 		dataType: string
-		lineageTag: 7af2e15f-5c26-4738-bc1a-67b1ef7f0e0d
+		lineageTag: fda1652b-f5b2-411c-8fa7-1f96904401d0
 		summarizeBy: none
-		sourceColumn: CODIGO_SUCURSAL
+		sourceColumn: Codigo Sucursal
 
 		annotation SummarizationSetBy = Automatic
 
-	column NOMBRE
+	column Nombre
 		dataType: string
-		lineageTag: b3bae4f3-afc7-40fa-ba07-fbe80aae1737
+		lineageTag: 00fb8919-7cfe-45b2-876a-702d5eb595f1
 		summarizeBy: none
-		sourceColumn: NOMBRE
+		sourceColumn: Nombre
 
 		annotation SummarizationSetBy = Automatic
 
-	column CIUDAD
+	column Ciudad
 		dataType: string
-		lineageTag: 75e9c3cd-ccad-4974-b436-c869f64602d8
+		lineageTag: d8ebc4b8-88c1-4312-98c3-ef0c7ccf9993
 		summarizeBy: none
-		sourceColumn: CIUDAD
+		sourceColumn: Ciudad
 
 		annotation SummarizationSetBy = Automatic
 
-	column DEPARTAMENTO
+	column Departamento
 		dataType: string
-		lineageTag: 0c3b4989-2d8a-45c2-89ee-d233f105d0a6
+		lineageTag: ec061ccb-cd79-4755-942e-f6fab09a6ee9
 		summarizeBy: none
-		sourceColumn: DEPARTAMENTO
+		sourceColumn: Departamento
 
 		annotation SummarizationSetBy = Automatic
 
-	column FECHA_APERTURA
+	column 'Fecha Apertura'
 		dataType: dateTime
 		formatString: Long Date
-		lineageTag: 84887131-4908-4cae-93ab-c4f1dfb24daa
+		lineageTag: f22b13f4-07a5-49e8-8e38-c0fa07bfa747
 		summarizeBy: none
-		sourceColumn: FECHA_APERTURA
+		sourceColumn: Fecha Apertura
 
 		variation Variation
 			isDefault
-			relationship: 0f091f40-6b85-4e6d-9353-0f0df9693c97
-			defaultHierarchy: LocalDateTable_6eca6964-18d1-4a0e-b568-0903d2b04841.'Date Hierarchy'
+			relationship: 48c6d444-9436-45a4-9a89-a158730a5a0d
+			defaultHierarchy: LocalDateTable_6a5501a3-c529-4168-a6c7-f6b49b7a3903.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
 
-	column ES_ACTIVA
+	column 'Es Activa'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 24a7f25b-ad21-4c97-ba9e-3090a1535982
+		lineageTag: 60c05c73-ace6-40be-852a-4baed0a4d3eb
 		summarizeBy: none
-		sourceColumn: ES_ACTIVA
+		sourceColumn: Es Activa
 
 		annotation SummarizationSetBy = Automatic
 
-	column CODIGO_PAIS
+	column 'Codigo Pais'
 		dataType: string
-		lineageTag: ae793a7e-619a-4584-8837-d71206724711
+		lineageTag: 4b690bbc-985c-48d7-83fa-3deb2c123873
 		summarizeBy: none
-		sourceColumn: CODIGO_PAIS
+		sourceColumn: Codigo Pais
 
 		annotation SummarizationSetBy = Automatic
 
-	column NOMBRE_PAIS
+	column 'Nombre Pais'
 		dataType: string
-		lineageTag: 2e71bbca-b257-47c3-b711-4203446b30f8
+		lineageTag: f436ff98-dc92-4639-901e-f974cc1f33b3
 		summarizeBy: none
-		sourceColumn: NOMBRE_PAIS
+		sourceColumn: Nombre Pais
 
 		annotation SummarizationSetBy = Automatic
 
-	column CODIGO_MONEDA
+	column 'Codigo Moneda'
 		dataType: string
-		lineageTag: adc172ac-4843-4b3d-ad30-07e60e773afb
+		lineageTag: 64f51177-cf13-436c-b157-c022744ddbac
 		summarizeBy: none
-		sourceColumn: CODIGO_MONEDA
+		sourceColumn: Codigo Moneda
 
 		annotation SummarizationSetBy = Automatic
 
@@ -104,10 +104,15 @@ table DIM_SUCURSAL
 		mode: import
 		source =
 				let
-				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
-				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
-				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
-				    DIM_SUCURSAL_Table = GOLD_SV_Schema{[Name="DIM_SUCURSAL",Kind="Table"]}[Data]
+				    Origen   = Snowflake.Databases ( pServidor, pAlmacen, [ Implementation = "2.0", Role = pRol ] ),
+				    Base     = Origen{ [ Name = "ANALYTICS", Kind = "Database" ] }[Data],
+				    Esquema  = Base{ [ Name = "GOLD_SV", Kind = "Schema" ] }[Data],
+				    Tabla    = Esquema{ [ Name = "DIM_SUCURSAL", Kind = "Table" ] }[Data],
+				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) )
 				in
-				    DIM_SUCURSAL_Table
+				    Nombres
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 

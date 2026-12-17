@@ -1,120 +1,120 @@
 table DIM_CLIENTE
 	lineageTag: a442c3c9-14d8-4c36-884a-cfff9d0003ec
 
-	column CLIENTE_KEY
+	column 'Cliente Key'
 		dataType: string
-		lineageTag: 64b34068-c456-44a6-9deb-1d557c291870
+		lineageTag: 7f5799ef-eb3d-458d-9f02-fba85a4323e3
 		summarizeBy: none
-		sourceColumn: CLIENTE_KEY
+		sourceColumn: Cliente Key
 
 		annotation SummarizationSetBy = Automatic
 
-	column ID_CLIENTE
+	column 'Id Cliente'
 		dataType: double
-		lineageTag: dd490885-ac02-422e-be06-52294e1bee9b
+		lineageTag: e08e71f0-b0bb-4fd4-ad9f-0fb659ad7029
 		summarizeBy: sum
-		sourceColumn: ID_CLIENTE
+		sourceColumn: Id Cliente
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column NOMBRE_CLIENTE
+	column 'Nombre Cliente'
 		dataType: string
-		lineageTag: 78f55e61-1c45-4ba9-a616-5008b52ead04
+		lineageTag: 895eeb3e-efb4-4b94-80cb-a7f9173efd7a
 		summarizeBy: none
-		sourceColumn: NOMBRE_CLIENTE
+		sourceColumn: Nombre Cliente
 
 		annotation SummarizationSetBy = Automatic
 
-	column TIPO_CLIENTE
+	column 'Tipo Cliente'
 		dataType: string
-		lineageTag: 8532ab5f-1a6e-43ae-a624-5ab0dc259304
+		lineageTag: d5a8556f-051b-4de2-9038-51baaab339da
 		summarizeBy: none
-		sourceColumn: TIPO_CLIENTE
+		sourceColumn: Tipo Cliente
 
 		annotation SummarizationSetBy = Automatic
 
-	column TIPO_DOCUMENTO_IDENTIDAD
+	column 'Tipo Documento Identidad'
 		dataType: string
-		lineageTag: 7227e521-62e3-4b70-9950-c623c566af20
+		lineageTag: d753a122-b670-4771-bde7-03b3aedfd52f
 		summarizeBy: none
-		sourceColumn: TIPO_DOCUMENTO_IDENTIDAD
+		sourceColumn: Tipo Documento Identidad
 
 		annotation SummarizationSetBy = Automatic
 
-	column NUMERO_DOCUMENTO
+	column 'Numero Documento'
 		dataType: string
-		lineageTag: ec8614b5-bd2a-4111-a2f7-28b8b7ce9bf1
+		lineageTag: b05be625-5cc3-4398-9428-3a8a424221f2
 		summarizeBy: none
-		sourceColumn: NUMERO_DOCUMENTO
+		sourceColumn: Numero Documento
 
 		annotation SummarizationSetBy = Automatic
 
-	column EMAIL
+	column Email
 		dataType: string
-		lineageTag: 80c9b943-91be-4ba2-a391-d130f24329b9
+		lineageTag: ebfbd5fc-0068-4c46-b194-e2864840f2ae
 		summarizeBy: none
-		sourceColumn: EMAIL
+		sourceColumn: Email
 
 		annotation SummarizationSetBy = Automatic
 
-	column TELEFONO
+	column Telefono
 		dataType: string
-		lineageTag: 360cdc6c-c06e-4bfb-bc61-ab851b033336
+		lineageTag: 679c8c22-1aa8-45b3-b09d-5aba27d24daa
 		summarizeBy: none
-		sourceColumn: TELEFONO
+		sourceColumn: Telefono
 
 		annotation SummarizationSetBy = Automatic
 
-	column CIUDAD
+	column Ciudad
 		dataType: string
-		lineageTag: 238d0620-f450-44a7-a053-3eee692e99a0
+		lineageTag: d5b6f2b1-7f3e-4a09-9074-8c1d13cdce0a
 		summarizeBy: none
-		sourceColumn: CIUDAD
+		sourceColumn: Ciudad
 
 		annotation SummarizationSetBy = Automatic
 
-	column FECHA_REGISTRO
+	column 'Fecha Registro'
 		dataType: dateTime
 		formatString: Long Date
-		lineageTag: 6cbefac4-ae12-4e67-b99e-0aeacaa1dc1f
+		lineageTag: e6a748c4-888c-496f-9847-1101b5eec565
 		summarizeBy: none
-		sourceColumn: FECHA_REGISTRO
+		sourceColumn: Fecha Registro
 
 		variation Variation
 			isDefault
-			relationship: 0a6d2fa4-7fc0-4d98-8307-b25b286a949e
-			defaultHierarchy: LocalDateTable_81182a79-c35e-4b5d-96d3-ecd858b40a74.'Date Hierarchy'
+			relationship: 89db5c55-9686-4741-a99f-abea80462f15
+			defaultHierarchy: LocalDateTable_9d3fe2cd-dde7-4ed7-a4fb-e0143f3db275.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
 
-	column ES_ACTIVO
+	column 'Es Activo'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 57b8b64c-dc27-4ff4-aa75-50c3114472cd
+		lineageTag: b307e68a-3e7e-47f0-9833-c08a552a76e0
 		summarizeBy: none
-		sourceColumn: ES_ACTIVO
+		sourceColumn: Es Activo
 
 		annotation SummarizationSetBy = Automatic
 
-	column TIENE_EMAIL
+	column 'Tiene Email'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 2464ee8b-3677-4d91-bf91-7a9535782340
+		lineageTag: bf4fb619-c561-4562-b4f1-f4088ac926e8
 		summarizeBy: none
-		sourceColumn: TIENE_EMAIL
+		sourceColumn: Tiene Email
 
 		annotation SummarizationSetBy = Automatic
 
-	column TIENE_TELEFONO
+	column 'Tiene Telefono'
 		dataType: boolean
 		formatString: """TRUE"";""TRUE"";""FALSE"""
-		lineageTag: 5f5808be-d129-490f-9094-77aa233860b3
+		lineageTag: 1aa54847-d265-4602-90b9-9245ba0fa437
 		summarizeBy: none
-		sourceColumn: TIENE_TELEFONO
+		sourceColumn: Tiene Telefono
 
 		annotation SummarizationSetBy = Automatic
 
@@ -122,10 +122,15 @@ table DIM_CLIENTE
 		mode: import
 		source =
 				let
-				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
-				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
-				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
-				    DIM_CLIENTE_Table = GOLD_SV_Schema{[Name="DIM_CLIENTE",Kind="Table"]}[Data]
+				    Origen   = Snowflake.Databases ( pServidor, pAlmacen, [ Implementation = "2.0", Role = pRol ] ),
+				    Base     = Origen{ [ Name = "ANALYTICS", Kind = "Database" ] }[Data],
+				    Esquema  = Base{ [ Name = "GOLD_SV", Kind = "Schema" ] }[Data],
+				    Tabla    = Esquema{ [ Name = "DIM_CLIENTE", Kind = "Table" ] }[Data],
+				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) )
 				in
-				    DIM_CLIENTE_Table
+				    Nombres
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 
