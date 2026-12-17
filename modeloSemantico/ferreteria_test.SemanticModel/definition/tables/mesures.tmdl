@@ -1,11 +1,30 @@
 table mesures
 	lineageTag: 13deb856-a7a3-4e7c-bd72-839d52b0e440
 
-	measure ventas_brutas = SUM('FCT_VENTAS'[Monto Bruto])
+	measure ventas_brutas = SUM ( 'FCT_VENTAS'[Monto Bruto] )
 		lineageTag: b90db482-072a-4ddb-ba60-bdde74bdde07
 
 	measure descuentos = SUM( 'FCT_VENTAS'[Monto Descuento])
 		lineageTag: 42c37f87-23f3-4f08-b66e-eb54a3a35355
+
+	measure Margen% = DIVIDE([margen_bruto],[ventas_brutas])
+		formatString: 0\ %;-0\ %;0\ %
+		lineageTag: 465d092b-33ea-4ca4-b73a-f9c6cc124381
+
+	measure margen_bruto = SUM('FCT_VENTAS'[Margen Linea])
+		lineageTag: 1370e3f2-edf0-455f-be69-26576dd25527
+
+	measure Margen%PA =
+			CALCULATE (
+			    [Margen%],
+			    DATEADD ( 'DIM_FECHA'[Fecha], -1, MONTH )
+			)
+		formatString: 0\ %;-0\ %;0\ %
+		lineageTag: 1644ad5c-8a3e-4a3c-8ce1-f55605255bd3
+
+	measure 'Margen % vs PA' = [Margen%] - [Margen%PA]
+		formatString: 0\ %;-0\ %;0\ %
+		lineageTag: 62a3aad6-ef9b-4139-ab02-107a76441344
 
 	column Column
 		isHidden

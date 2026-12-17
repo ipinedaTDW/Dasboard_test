@@ -2,12 +2,14 @@ table DIM_SUCURSAL
 	lineageTag: e871888c-0ddb-459d-b0a5-4f2c7bb9e88b
 
 	column 'Sucursal Key'
-		dataType: string
+		dataType: double
 		lineageTag: 8b90aa9d-a976-43b5-9617-bcf5a1227de1
 		summarizeBy: none
 		sourceColumn: Sucursal Key
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Id Sucursal'
 		dataType: double

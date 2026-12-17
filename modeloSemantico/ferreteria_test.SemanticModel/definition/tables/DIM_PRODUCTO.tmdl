@@ -2,12 +2,14 @@ table DIM_PRODUCTO
 	lineageTag: 16e43b91-2d7d-4ed3-ae3f-541e9c788b65
 
 	column 'Producto Key'
-		dataType: string
+		dataType: double
 		lineageTag: 2e857e35-9575-42f1-8430-285a23a1b51e
 		summarizeBy: none
 		sourceColumn: Producto Key
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Id Producto'
 		dataType: double

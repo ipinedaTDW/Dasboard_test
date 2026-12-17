@@ -2,12 +2,14 @@ table FCT_VENTAS
 	lineageTag: 65d79905-21cd-47de-a26c-eb21546aa5c4
 
 	column 'Detalle Key'
-		dataType: string
+		dataType: double
 		lineageTag: e373830e-6c4f-4d1d-b556-fc6152c61790
-		summarizeBy: none
+		summarizeBy: count
 		sourceColumn: Detalle Key
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Id Detalle'
 		dataType: double
@@ -58,36 +60,44 @@ table FCT_VENTAS
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Cliente Key'
-		dataType: string
+		dataType: double
 		lineageTag: 12e6450d-fc84-4c8a-bd29-bcdf368117ae
 		summarizeBy: none
 		sourceColumn: Cliente Key
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column 'Producto Key'
-		dataType: string
+		dataType: double
 		lineageTag: 6276671a-3c33-4266-8b98-ca3773bf52d1
 		summarizeBy: none
 		sourceColumn: Producto Key
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column 'Sucursal Key'
-		dataType: string
+		dataType: double
 		lineageTag: 8039cf34-8f71-42f8-a209-d6e936ffb2bc
 		summarizeBy: none
 		sourceColumn: Sucursal Key
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column 'Empleado Key'
-		dataType: string
+		dataType: double
 		lineageTag: 19834a81-80a7-4470-bac8-b112eff06afa
 		summarizeBy: none
 		sourceColumn: Empleado Key
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Id Promocion'
 		dataType: double

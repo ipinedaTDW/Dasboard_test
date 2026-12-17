@@ -3,7 +3,7 @@ table DIM_FECHA
 	dataCategory: Time
 
 	column 'Fecha Key'
-		dataType: double
+		dataType: int64
 		lineageTag: 1ce45b1a-391c-4bc3-b3b1-12efa7377514
 		summarizeBy: none
 		sourceColumn: Fecha Key
@@ -25,9 +25,9 @@ table DIM_FECHA
 		annotation UnderlyingDateTimeDataType = Date
 
 	column Anio
-		dataType: double
+		dataType: int64
 		lineageTag: 0c8fd336-7a20-4886-ac06-e9652cdfa4a5
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Anio
 
 		annotation SummarizationSetBy = Automatic
@@ -35,9 +35,9 @@ table DIM_FECHA
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column Trimestre
-		dataType: double
+		dataType: int64
 		lineageTag: d0df185d-bfd1-4c1d-92c3-11dd077cfd99
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Trimestre
 
 		annotation SummarizationSetBy = Automatic
@@ -45,9 +45,9 @@ table DIM_FECHA
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column Mes
-		dataType: double
+		dataType: int64
 		lineageTag: ace33a63-ab6a-4fb7-bed3-08015e1d3681
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Mes
 
 		annotation SummarizationSetBy = Automatic
@@ -66,9 +66,9 @@ table DIM_FECHA
 		annotation SummarizationSetBy = Automatic
 
 	column Dia
-		dataType: double
+		dataType: int64
 		lineageTag: 523b119b-9989-4d5b-a875-96a74328208a
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Dia
 
 		annotation SummarizationSetBy = Automatic
@@ -76,9 +76,9 @@ table DIM_FECHA
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Dia Semana'
-		dataType: double
+		dataType: int64
 		lineageTag: bd57154e-d13b-42fa-af0a-d4ec565c90e2
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Dia Semana
 
 		annotation SummarizationSetBy = Automatic
@@ -113,9 +113,10 @@ table DIM_FECHA
 				    Base     = Origen{ [ Name = "ANALYTICS", Kind = "Database" ] }[Data],
 				    Esquema  = Base{ [ Name = "GOLD_SV", Kind = "Schema" ] }[Data],
 				    Tabla    = Esquema{ [ Name = "DIM_FECHA", Kind = "Table" ] }[Data],
-				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) )
+				    Nombres  = Table.TransformColumnNames ( Tabla, each Text.Proper ( Text.Replace ( _, "_", " " ) ) ),
+				    #"Changed Type" = Table.TransformColumnTypes(Nombres,{{"Anio", Int64.Type}, {"Trimestre", Int64.Type}, {"Mes", Int64.Type}, {"Dia", Int64.Type}, {"Dia Semana", Int64.Type}, {"Fecha Key", Int64.Type}})
 				in
-				    Nombres
+				    #"Changed Type"
 
 	annotation PBI_NavigationStepName = Navigation
 

@@ -30,7 +30,6 @@ relationship AutoDetected_f3da453c-bc2b-4718-98d6-e3c3412f6386
 	toColumn: DIM_PRODUCTO.'Producto Key'
 
 relationship AutoDetected_06c21518-86a2-4054-beee-7311b945fcce
-	isActive: false
 	fromColumn: FCT_VENTAS.'Sucursal Key'
 	toColumn: DIM_SUCURSAL.'Sucursal Key'
 

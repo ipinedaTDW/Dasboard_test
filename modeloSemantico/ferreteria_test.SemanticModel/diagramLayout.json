@@ -4,8 +4,8 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 0,
-        "y": 0
+        "x": 42.388540921488378,
+        "y": 142.74964516207115
       },
       "nodes": [
         {
@@ -23,8 +23,8 @@
         },
         {
           "location": {
-            "x": 841.97282624157992,
-            "y": 338.71980007687318
+            "x": 813.86008469628769,
+            "y": 117.33196040769698
           },
           "nodeIndex": "DIM_EMPLEADO",
           "nodeLineageTag": "fb2aaa79-278b-4e66-a21d-0a71a924774e",
@@ -100,7 +100,7 @@
         }
       ],
       "name": "All tables",
-      "zoomValue": 56.913695073895674,
+      "zoomValue": 80.210356999488269,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,

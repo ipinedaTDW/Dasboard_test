@@ -2,12 +2,14 @@ table DIM_EMPLEADO
 	lineageTag: fb2aaa79-278b-4e66-a21d-0a71a924774e
 
 	column 'Empleado Key'
-		dataType: string
+		dataType: double
 		lineageTag: 61399b28-ea67-48d2-963e-c2414024b675
 		summarizeBy: none
 		sourceColumn: Empleado Key
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Id Empleado'
 		dataType: double

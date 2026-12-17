@@ -2,12 +2,14 @@ table DIM_CLIENTE
 	lineageTag: a442c3c9-14d8-4c36-884a-cfff9d0003ec
 
 	column 'Cliente Key'
-		dataType: string
+		dataType: double
 		lineageTag: 7f5799ef-eb3d-458d-9f02-fba85a4323e3
 		summarizeBy: none
 		sourceColumn: Cliente Key
 
 		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column 'Id Cliente'
 		dataType: double
