@@ -1,0 +1,5 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbip
+*.pbix
+"@ | Set-Content .gitignore -Encoding ascii
