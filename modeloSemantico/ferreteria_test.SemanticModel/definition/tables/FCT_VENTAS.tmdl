@@ -1,0 +1,210 @@
+table FCT_VENTAS
+	lineageTag: 65d79905-21cd-47de-a26c-eb21546aa5c4
+
+	column DETALLE_KEY
+		dataType: string
+		lineageTag: 17fde7c2-3f90-43f6-9802-e13f99fb7725
+		summarizeBy: none
+		sourceColumn: DETALLE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_DETALLE
+		dataType: double
+		lineageTag: 1135fc09-e05f-4f80-9f7a-f8f7efff0345
+		summarizeBy: sum
+		sourceColumn: ID_DETALLE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ID_VENTA
+		dataType: double
+		lineageTag: 60f5ac03-6f83-439c-b848-e537dea24ba7
+		summarizeBy: sum
+		sourceColumn: ID_VENTA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMERO_LINEA
+		dataType: double
+		lineageTag: 7dc497d0-fed4-4615-a264-c0e11464caf5
+		summarizeBy: sum
+		sourceColumn: NUMERO_LINEA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMERO_FACTURA
+		dataType: string
+		lineageTag: aab420d2-76cf-47e9-b97d-901763adc520
+		summarizeBy: none
+		sourceColumn: NUMERO_FACTURA
+
+		annotation SummarizationSetBy = Automatic
+
+	column FECHA_KEY
+		dataType: double
+		lineageTag: fc76ac98-0b6f-4d24-982d-a366bc6f3a2e
+		summarizeBy: none
+		sourceColumn: FECHA_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CLIENTE_KEY
+		dataType: string
+		lineageTag: 59be580f-df3f-462c-844e-274bb63e4739
+		summarizeBy: none
+		sourceColumn: CLIENTE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODUCTO_KEY
+		dataType: string
+		lineageTag: 2d508808-96a2-4d7e-9577-c6c6ee2f3bd3
+		summarizeBy: none
+		sourceColumn: PRODUCTO_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUCURSAL_KEY
+		dataType: string
+		lineageTag: b9908991-1573-41b9-9b65-2403626f4131
+		summarizeBy: none
+		sourceColumn: SUCURSAL_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLEADO_KEY
+		dataType: string
+		lineageTag: f39649f4-523d-4e29-9e9f-e2c748ce165d
+		summarizeBy: none
+		sourceColumn: EMPLEADO_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_PROMOCION
+		dataType: double
+		lineageTag: e86caa54-2d1d-4e76-a547-aba9233de69e
+		summarizeBy: sum
+		sourceColumn: ID_PROMOCION
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MONEDA
+		dataType: string
+		lineageTag: 147f07ae-dc76-48a0-baa8-a1172f608e9d
+		summarizeBy: none
+		sourceColumn: MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CANTIDAD
+		dataType: double
+		lineageTag: 157622b9-5793-4f16-ad76-9e060683b544
+		summarizeBy: sum
+		sourceColumn: CANTIDAD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PRECIO_UNITARIO
+		dataType: double
+		lineageTag: 282c584d-5618-46f1-a2c2-be04df605371
+		summarizeBy: sum
+		sourceColumn: PRECIO_UNITARIO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PORCENTAJE_DESCUENTO
+		dataType: double
+		lineageTag: c48b20a8-c7e2-462d-aaca-fce63c3353ba
+		summarizeBy: sum
+		sourceColumn: PORCENTAJE_DESCUENTO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MONTO_BRUTO
+		dataType: double
+		lineageTag: e915f704-d3d0-40b5-acdd-c48f7d2882fa
+		summarizeBy: sum
+		sourceColumn: MONTO_BRUTO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MONTO_DESCUENTO
+		dataType: double
+		lineageTag: 2675c64d-8a13-4843-8251-89313b9328f9
+		summarizeBy: sum
+		sourceColumn: MONTO_DESCUENTO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MONTO_IMPUESTO
+		dataType: double
+		lineageTag: 17827ce5-93a8-4cc0-9818-317790865c7b
+		summarizeBy: sum
+		sourceColumn: MONTO_IMPUESTO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOTAL_LINEA
+		dataType: double
+		lineageTag: a050fe22-c34a-4754-b50c-c10e1e656438
+		summarizeBy: sum
+		sourceColumn: TOTAL_LINEA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COSTO_TOTAL
+		dataType: double
+		lineageTag: 6f119107-3190-418b-8d74-afea3c4b1946
+		summarizeBy: sum
+		sourceColumn: COSTO_TOTAL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MARGEN
+		dataType: double
+		lineageTag: 0c5f24e8-53c9-4be1-a26b-777ecff84fe1
+		summarizeBy: sum
+		sourceColumn: MARGEN
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition FCT_VENTAS = m
+		mode: import
+		source =
+				let
+				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
+				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
+				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
+				    FCT_VENTAS_Table = GOLD_SV_Schema{[Name="FCT_VENTAS",Kind="Table"]}[Data]
+				in
+				    FCT_VENTAS_Table
+

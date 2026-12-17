@@ -1,0 +1,131 @@
+table DIM_CLIENTE
+	lineageTag: a442c3c9-14d8-4c36-884a-cfff9d0003ec
+
+	column CLIENTE_KEY
+		dataType: string
+		lineageTag: 64b34068-c456-44a6-9deb-1d557c291870
+		summarizeBy: none
+		sourceColumn: CLIENTE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_CLIENTE
+		dataType: double
+		lineageTag: dd490885-ac02-422e-be06-52294e1bee9b
+		summarizeBy: sum
+		sourceColumn: ID_CLIENTE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NOMBRE_CLIENTE
+		dataType: string
+		lineageTag: 78f55e61-1c45-4ba9-a616-5008b52ead04
+		summarizeBy: none
+		sourceColumn: NOMBRE_CLIENTE
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_CLIENTE
+		dataType: string
+		lineageTag: 8532ab5f-1a6e-43ae-a624-5ab0dc259304
+		summarizeBy: none
+		sourceColumn: TIPO_CLIENTE
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_DOCUMENTO_IDENTIDAD
+		dataType: string
+		lineageTag: 7227e521-62e3-4b70-9950-c623c566af20
+		summarizeBy: none
+		sourceColumn: TIPO_DOCUMENTO_IDENTIDAD
+
+		annotation SummarizationSetBy = Automatic
+
+	column NUMERO_DOCUMENTO
+		dataType: string
+		lineageTag: ec8614b5-bd2a-4111-a2f7-28b8b7ce9bf1
+		summarizeBy: none
+		sourceColumn: NUMERO_DOCUMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMAIL
+		dataType: string
+		lineageTag: 80c9b943-91be-4ba2-a391-d130f24329b9
+		summarizeBy: none
+		sourceColumn: EMAIL
+
+		annotation SummarizationSetBy = Automatic
+
+	column TELEFONO
+		dataType: string
+		lineageTag: 360cdc6c-c06e-4bfb-bc61-ab851b033336
+		summarizeBy: none
+		sourceColumn: TELEFONO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CIUDAD
+		dataType: string
+		lineageTag: 238d0620-f450-44a7-a053-3eee692e99a0
+		summarizeBy: none
+		sourceColumn: CIUDAD
+
+		annotation SummarizationSetBy = Automatic
+
+	column FECHA_REGISTRO
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6cbefac4-ae12-4e67-b99e-0aeacaa1dc1f
+		summarizeBy: none
+		sourceColumn: FECHA_REGISTRO
+
+		variation Variation
+			isDefault
+			relationship: 0a6d2fa4-7fc0-4d98-8307-b25b286a949e
+			defaultHierarchy: LocalDateTable_81182a79-c35e-4b5d-96d3-ecd858b40a74.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ES_ACTIVO
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 57b8b64c-dc27-4ff4-aa75-50c3114472cd
+		summarizeBy: none
+		sourceColumn: ES_ACTIVO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIENE_EMAIL
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 2464ee8b-3677-4d91-bf91-7a9535782340
+		summarizeBy: none
+		sourceColumn: TIENE_EMAIL
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIENE_TELEFONO
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 5f5808be-d129-490f-9094-77aa233860b3
+		summarizeBy: none
+		sourceColumn: TIENE_TELEFONO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DIM_CLIENTE = m
+		mode: import
+		source =
+				let
+				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
+				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
+				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
+				    DIM_CLIENTE_Table = GOLD_SV_Schema{[Name="DIM_CLIENTE",Kind="Table"]}[Data]
+				in
+				    DIM_CLIENTE_Table
+

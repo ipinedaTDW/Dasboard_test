@@ -1,0 +1,113 @@
+table DIM_SUCURSAL
+	lineageTag: e871888c-0ddb-459d-b0a5-4f2c7bb9e88b
+
+	column SUCURSAL_KEY
+		dataType: string
+		lineageTag: cc532dc5-7340-40ee-bb8c-15c5e5415f81
+		summarizeBy: none
+		sourceColumn: SUCURSAL_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_SUCURSAL
+		dataType: double
+		lineageTag: 771ec379-5c51-42d0-a03a-9d948b5777de
+		summarizeBy: sum
+		sourceColumn: ID_SUCURSAL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CODIGO_SUCURSAL
+		dataType: string
+		lineageTag: 7af2e15f-5c26-4738-bc1a-67b1ef7f0e0d
+		summarizeBy: none
+		sourceColumn: CODIGO_SUCURSAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE
+		dataType: string
+		lineageTag: b3bae4f3-afc7-40fa-ba07-fbe80aae1737
+		summarizeBy: none
+		sourceColumn: NOMBRE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CIUDAD
+		dataType: string
+		lineageTag: 75e9c3cd-ccad-4974-b436-c869f64602d8
+		summarizeBy: none
+		sourceColumn: CIUDAD
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPARTAMENTO
+		dataType: string
+		lineageTag: 0c3b4989-2d8a-45c2-89ee-d233f105d0a6
+		summarizeBy: none
+		sourceColumn: DEPARTAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column FECHA_APERTURA
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 84887131-4908-4cae-93ab-c4f1dfb24daa
+		summarizeBy: none
+		sourceColumn: FECHA_APERTURA
+
+		variation Variation
+			isDefault
+			relationship: 0f091f40-6b85-4e6d-9353-0f0df9693c97
+			defaultHierarchy: LocalDateTable_6eca6964-18d1-4a0e-b568-0903d2b04841.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ES_ACTIVA
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 24a7f25b-ad21-4c97-ba9e-3090a1535982
+		summarizeBy: none
+		sourceColumn: ES_ACTIVA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODIGO_PAIS
+		dataType: string
+		lineageTag: ae793a7e-619a-4584-8837-d71206724711
+		summarizeBy: none
+		sourceColumn: CODIGO_PAIS
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE_PAIS
+		dataType: string
+		lineageTag: 2e71bbca-b257-47c3-b711-4203446b30f8
+		summarizeBy: none
+		sourceColumn: NOMBRE_PAIS
+
+		annotation SummarizationSetBy = Automatic
+
+	column CODIGO_MONEDA
+		dataType: string
+		lineageTag: adc172ac-4843-4b3d-ad30-07e60e773afb
+		summarizeBy: none
+		sourceColumn: CODIGO_MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DIM_SUCURSAL = m
+		mode: import
+		source =
+				let
+				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
+				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
+				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
+				    DIM_SUCURSAL_Table = GOLD_SV_Schema{[Name="DIM_SUCURSAL",Kind="Table"]}[Data]
+				in
+				    DIM_SUCURSAL_Table
+

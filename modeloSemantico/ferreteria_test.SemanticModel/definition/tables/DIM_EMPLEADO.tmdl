@@ -1,0 +1,97 @@
+table DIM_EMPLEADO
+	lineageTag: fb2aaa79-278b-4e66-a21d-0a71a924774e
+
+	column EMPLEADO_KEY
+		dataType: string
+		lineageTag: a6cf136c-28f8-4ffc-b484-b11370dcab5b
+		summarizeBy: none
+		sourceColumn: EMPLEADO_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_EMPLEADO
+		dataType: double
+		lineageTag: 2f55605f-6b7a-46ba-92fd-dd7c89e0d399
+		summarizeBy: sum
+		sourceColumn: ID_EMPLEADO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CODIGO_EMPLEADO
+		dataType: string
+		lineageTag: 905c6428-bebd-4355-b424-af180e9856da
+		summarizeBy: none
+		sourceColumn: CODIGO_EMPLEADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE_COMPLETO
+		dataType: string
+		lineageTag: 3abb4a04-f1fd-4e4b-8923-4164ed8dbb5f
+		summarizeBy: none
+		sourceColumn: NOMBRE_COMPLETO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CARGO
+		dataType: string
+		lineageTag: 63e12e3d-ca81-459d-9395-bb49f1d3fe10
+		summarizeBy: none
+		sourceColumn: CARGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMAIL
+		dataType: string
+		lineageTag: e1e32271-a5e9-4f23-aa49-e5907e2a787b
+		summarizeBy: none
+		sourceColumn: EMAIL
+
+		annotation SummarizationSetBy = Automatic
+
+	column FECHA_CONTRATACION
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 76d80b18-e954-4451-ba95-ca7f19e9e835
+		summarizeBy: none
+		sourceColumn: FECHA_CONTRATACION
+
+		variation Variation
+			isDefault
+			relationship: 2ac9d6f6-bb6e-4ae0-b4f5-fcfbb9b91371
+			defaultHierarchy: LocalDateTable_86c8e445-1a62-4649-900a-f0a79e83d1bc.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ES_ACTIVO
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 3f7e9caf-6aa9-42c0-a951-48937da35c58
+		summarizeBy: none
+		sourceColumn: ES_ACTIVO
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUCURSAL
+		dataType: string
+		lineageTag: 7778c371-443a-4606-b1d6-ca905ae8f14e
+		summarizeBy: none
+		sourceColumn: SUCURSAL
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DIM_EMPLEADO = m
+		mode: import
+		source =
+				let
+				    Source = Snowflake.Databases("CTVNZWP-DV92970.snowflakecomputing.com","TRANSFORMING",[Implementation="2.0", Role="BI_READER"]),
+				    ANALYTICS_Database = Source{[Name="ANALYTICS",Kind="Database"]}[Data],
+				    GOLD_SV_Schema = ANALYTICS_Database{[Name="GOLD_SV",Kind="Schema"]}[Data],
+				    DIM_EMPLEADO_Table = GOLD_SV_Schema{[Name="DIM_EMPLEADO",Kind="Table"]}[Data]
+				in
+				    DIM_EMPLEADO_Table
+

@@ -7,9 +7,88 @@
         "x": 0,
         "y": 0
       },
-      "nodes": [],
+      "nodes": [
+        {
+          "location": {
+            "x": 195.08380570101696,
+            "y": 650.41230519616943
+          },
+          "nodeIndex": "DIM_CLIENTE",
+          "nodeLineageTag": "a442c3c9-14d8-4c36-884a-cfff9d0003ec",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 841.97282624157992,
+            "y": 338.71980007687318
+          },
+          "nodeIndex": "DIM_EMPLEADO",
+          "nodeLineageTag": "fb2aaa79-278b-4e66-a21d-0a71a924774e",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 304.49313505927478,
+            "y": -50
+          },
+          "nodeIndex": "DIM_FECHA",
+          "nodeLineageTag": "1b4d32fa-4fe3-4d73-ad15-c1e23198011b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 763.40716533387558,
+            "y": 685.01795548314146
+          },
+          "nodeIndex": "DIM_PRODUCTO",
+          "nodeLineageTag": "16e43b91-2d7d-4ed3-ae3f-541e9c788b65",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 300.26857656885738
+          },
+          "nodeIndex": "DIM_SUCURSAL",
+          "nodeLineageTag": "e871888c-0ddb-459d-b0a5-4f2c7bb9e88b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 479.24276444725808,
+            "y": 356.82701102928422
+          },
+          "nodeIndex": "FCT_VENTAS",
+          "nodeLineageTag": "65d79905-21cd-47de-a26c-eb21546aa5c4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
       "name": "All tables",
-      "zoomValue": 100,
+      "zoomValue": 50.346892102823205,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
