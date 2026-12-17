@@ -23,6 +23,7 @@ ref table DateTableTemplate_6ddad0af-9c98-46fc-9968-8b315b455bba
 ref table LocalDateTable_9d3fe2cd-dde7-4ed7-a4fb-e0143f3db275
 ref table LocalDateTable_c61bfcd1-241e-439d-89b4-e50ec8ae67ab
 ref table LocalDateTable_6a5501a3-c529-4168-a6c7-f6b49b7a3903
+ref table mesures
 
 ref cultureInfo en-US
 

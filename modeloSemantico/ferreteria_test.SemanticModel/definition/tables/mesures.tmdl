@@ -1,0 +1,20 @@
+table mesures
+	lineageTag: 13deb856-a7a3-4e7c-bd72-839d52b0e440
+
+	column Column
+		formatString: 0
+		lineageTag: f9ebce27-32c6-49d3-a213-319063d7aa99
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition mesures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 41b9bd3be4e840219c52d73f9664b322
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

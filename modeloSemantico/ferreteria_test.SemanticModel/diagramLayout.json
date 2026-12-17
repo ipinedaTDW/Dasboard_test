@@ -85,6 +85,18 @@
             "width": 234
           },
           "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1075.97282624158,
+            "y": 417.50897774157079
+          },
+          "nodeIndex": "mesures",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",
